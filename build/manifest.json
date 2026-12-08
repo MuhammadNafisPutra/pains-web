@@ -1,0 +1,35 @@
+{
+  "_color-lab-CJdIUzys.js": {
+    "file": "assets/color-lab-CJdIUzys.js",
+    "name": "color-lab"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-C5xCCk-4.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-DVRIFa7i.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/room-preview.js": {
+    "file": "assets/room-preview-BXlVfoOK.js",
+    "name": "room-preview",
+    "src": "resources/js/room-preview.js",
+    "isEntry": true,
+    "imports": [
+      "_color-lab-CJdIUzys.js"
+    ]
+  },
+  "resources/js/visualizer.js": {
+    "file": "assets/visualizer-BeFa7QGp.js",
+    "name": "visualizer",
+    "src": "resources/js/visualizer.js",
+    "isEntry": true,
+    "imports": [
+      "_color-lab-CJdIUzys.js"
+    ]
+  }
+}

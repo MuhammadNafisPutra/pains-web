@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Katalog warna cat Pains. Coba warna pada foto ruangan, lalu beli di toko terdekat.">
+    <title>Visualisasi | Pains</title>
+    <link rel="icon" href="/pains-web/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=newsreader:300,400,400i,500|schibsted-grotesk:400,500,600|ibm-plex-mono:400,500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="/pains-web/build/assets/app-C5xCCk-4.css" /><link rel="modulepreload" as="script" href="/pains-web/build/assets/app-DVRIFa7i.js" /><link rel="stylesheet" href="/pains-web/build/assets/app-C5xCCk-4.css" /><script type="module" src="/pains-web/build/assets/app-DVRIFa7i.js"></script></head>
+<body class="min-h-screen flex flex-col"  data-static="1" >
+
+    
+    
+    <header id="site-header" data-overlay="1"
+            class="group/nav fixed inset-x-0 top-0 z-40 transition-[background-color,color,box-shadow] duration-300
+                   text-white
+                   [&.is-solid]:bg-paper/80 [&.is-solid]:text-ink [&.is-solid]:backdrop-blur-xl [&.is-solid]:shadow-[0_1px_0_rgba(30,36,32,.08)]">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 h-[72px] flex items-center justify-between gap-6">
+            <a href="/pains-web" aria-label="Beranda Pains" class="transition-opacity hover:opacity-80">
+                <span class="inline-flex items-center gap-2 ">
+    <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" class="flex-shrink-0">
+        <rect x="7" y="4" width="6" height="24" rx="1" fill="currentColor"/>
+        <path d="M14.5 4H17a8 8 0 0 1 0 16h-2.5z" fill="#9CAF88"/>
+    </svg>
+            <span class="font-display text-[1.6rem] leading-none tracking-tight">Pains</span>
+    </span>
+            </a>
+
+            <nav class="hidden sm:flex items-center gap-1 rounded-full p-1 text-sm
+                        bg-white/10 ring-1 ring-white/20 backdrop-blur-md
+                        group-[.is-solid]/nav:bg-ink/[.04] group-[.is-solid]/nav:ring-ink/[.06]">
+                                                        <a href="/pains-web"
+                       class="relative rounded-full px-4 py-1.5 transition-colors
+                              opacity-80 hover:opacity-100 hover:bg-white/10 group-[.is-solid]/nav:hover:bg-ink/5">
+                        Beranda
+                                            </a>
+                                                        <a href="/pains-web/katalog"
+                       class="relative rounded-full px-4 py-1.5 transition-colors
+                              opacity-80 hover:opacity-100 hover:bg-white/10 group-[.is-solid]/nav:hover:bg-ink/5">
+                        Katalog
+                                            </a>
+                                                        <a href="/pains-web/visualisasi"
+                       class="relative rounded-full px-4 py-1.5 transition-colors
+                              bg-white text-ink shadow-sm">
+                        Visualisasi
+                                            </a>
+                                                        <a href="/pains-web/favorit"
+                       class="relative rounded-full px-4 py-1.5 transition-colors
+                              opacity-80 hover:opacity-100 hover:bg-white/10 group-[.is-solid]/nav:hover:bg-ink/5">
+                        Favorit
+                                                    <span data-fav-count class="hidden ml-1 [&:not(.hidden)]:inline-flex min-w-[1.25rem] h-5 items-center justify-center rounded-full bg-clay px-1 text-[10px] font-semibold text-white"></span>
+                                            </a>
+                            </nav>
+
+            
+            <details class="sm:hidden relative">
+                <summary class="list-none cursor-pointer rounded-full px-4 py-2 text-sm font-medium ring-1 ring-current/30 backdrop-blur-md">Menu</summary>
+                <div class="absolute right-0 mt-3 w-52 rounded-2xl bg-paper text-ink ring-1 ring-ink/10 shadow-2xl p-2">
+                                            <a href="/pains-web" class="flex items-center justify-between rounded-xl px-3 py-2.5 text-sm hover:bg-paper-deep">
+                            Beranda
+                                                    </a>
+                                            <a href="/pains-web/katalog" class="flex items-center justify-between rounded-xl px-3 py-2.5 text-sm hover:bg-paper-deep">
+                            Katalog
+                                                    </a>
+                                            <a href="/pains-web/visualisasi" class="flex items-center justify-between rounded-xl px-3 py-2.5 text-sm hover:bg-paper-deep">
+                            Visualisasi
+                                                    </a>
+                                            <a href="/pains-web/favorit" class="flex items-center justify-between rounded-xl px-3 py-2.5 text-sm hover:bg-paper-deep">
+                            Favorit
+                                                            <span data-fav-count class="hidden rounded-full bg-clay px-1.5 text-[10px] font-semibold text-white"></span>
+                                                    </a>
+                                    </div>
+            </details>
+        </div>
+    </header>
+
+    
+    
+    
+    
+    <main class="flex-1">
+        
+<section class="relative isolate overflow-hidden bg-ink text-white">
+    <img src="https://images.unsplash.com/photo-1631510083755-11ecb5172d81?auto=format&amp;fit=crop&amp;w=2200&amp;q=80"
+         alt="Sofa hijau dengan bantal motif di depan dinding putih" class="absolute inset-0 -z-10 h-full w-full object-cover scale-105"
+         style="object-position: center 45%;">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/75 via-black/35 to-black/45"></div>
+    <div class="absolute inset-0 -z-10 bg-gradient-to-r from-black/40 to-transparent"></div>
+
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-36 sm:pt-44 pb-12 sm:pb-16 reveal">
+                    <p class="kicker !text-white/70">Visualisasi</p>
+                <h1 class="mt-4 font-display font-light text-5xl sm:text-7xl leading-[0.95] tracking-[-0.025em]">Ruangan Anda</h1>
+                    <p class="mt-5 max-w-xl text-white/80 text-lg leading-relaxed">Unggah foto ruangan, pilih warna, lalu klik dinding. Foto tidak dikirim ke server.</p>
+            </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-5 sm:px-8 pt-10">
+
+    <div class="grid lg:grid-cols-[1fr_300px] gap-8 lg:gap-10 items-start">
+
+        
+        <div>
+            
+            <div id="drop-area"
+                 class="relative overflow-hidden rounded-2xl border-2 border-dashed border-ink/15 bg-white/60 backdrop-blur-sm px-6 py-20 text-center transition-colors hover:border-ink/35">
+                <input type="file" id="room-photo-input" accept="image/*" class="hidden">
+                <p class="display text-2xl">Unggah foto ruangan</p>
+                <p class="mt-2 text-sm text-ink-soft">Gunakan foto yang menghadap dinding dengan cahaya merata.</p>
+                <label for="room-photo-input" class="btn-primary mt-6 cursor-pointer">Pilih foto</label>
+                <p class="mt-3 text-xs text-ink-mute">Format JPG atau PNG, atau seret foto ke sini.</p>
+            </div>
+
+            
+            <div id="canvas-wrapper" class="mt-6 hidden scroll-mt-24">
+
+                <div class="flex flex-wrap items-center gap-x-5 gap-y-3 border-y border-ink/10 py-3 mb-4">
+                    <div class="flex flex-wrap items-center gap-1.5">
+                        <button id="tool-click" type="button" class="tool-btn tool-active" aria-pressed="true" title="Klik titik untuk mengisi area otomatis">
+                            Klik otomatis
+                        </button>
+                        <button id="tool-add" type="button" class="tool-btn" aria-pressed="false" title="Seret kuas untuk mewarnai manual">
+                            Kuas tambah
+                        </button>
+                        <button id="tool-erase" type="button" class="tool-btn" aria-pressed="false" title="Seret kuas untuk menghapus warna">
+                            Kuas hapus
+                        </button>
+                    </div>
+
+                    <label class="flex items-center gap-2 text-xs text-ink-soft" title="Geser ke kanan untuk area yang lebih luas. Hasil klik terakhir langsung menyesuaikan.">
+                        Jangkauan
+                        <input type="range" id="tolerance" min="10" max="100" value="40" class="w-24 accent-ink">
+                        <span id="tolerance-value" class="font-mono w-6">40</span>
+                    </label>
+
+                    <label id="brush-row" class="hidden [&:not(.hidden)]:flex items-center gap-2 text-xs text-ink-soft">
+                        Ukuran kuas
+                        <input type="range" id="brush-size" min="5" max="80" value="20" class="w-20 accent-ink">
+                        <span id="brush-size-value" class="font-mono w-5">20</span>
+                    </label>
+                    <label class="brush-only hidden [&:not(.hidden)]:flex items-center gap-2 text-xs text-ink-soft" title="Kuas hanya mengenai permukaan yang mirip dengan titik awal goresan">
+                        <input type="checkbox" id="brush-smart" checked class="accent-ink">
+                        Ikuti tepi
+                    </label>
+
+                    <div class="flex items-center gap-4 ml-auto text-xs">
+                        <button id="compare-btn" type="button" class="text-ink-soft hover:text-ink select-none" title="Tahan untuk melihat foto asli">Tahan: lihat asli</button>
+                        <button id="undo-btn" type="button" class="text-ink-soft hover:text-ink">Urungkan</button>
+                        <button id="reset-btn" type="button" class="text-ink-soft hover:text-clay-dark">Reset</button>
+                        <button id="download-btn" type="button"
+                           class="rounded-full bg-ink px-4 py-1.5 font-semibold text-paper hover:bg-pains-green-dark">
+                            Unduh
+                        </button>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <canvas id="room-canvas" class="w-full rounded-sm ring-1 ring-ink/10 cursor-crosshair block touch-none select-none"></canvas>
+                    <div id="brush-ring" aria-hidden="true"
+                         class="hidden pointer-events-none absolute rounded-full border-2 border-white shadow-[0_0_0_1px_rgba(0,0,0,.45)] data-[mode=erase]:border-red-400"></div>
+
+                    <div id="analysis-overlay"
+                         class="hidden absolute inset-0 rounded-sm bg-ink/70 backdrop-blur-sm flex flex-col items-center justify-center z-10">
+                        <div class="flex flex-col items-center gap-3 text-paper text-center px-6">
+                            <p id="analysis-status" class="font-display text-xl">Menganalisis gambar…</p>
+                            <p class="text-xs text-paper/70">Mendeteksi batas dinding.</p>
+                            <div class="mt-2 w-48 h-px bg-paper/20 overflow-hidden">
+                                <div id="analysis-progress" class="h-full bg-paper transition-all duration-300" style="width:0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p id="viz-hint" role="status" aria-live="polite"
+                   class="mt-3 min-h-[1.25rem] text-sm text-ink transition-opacity duration-300 data-[tone=error]:text-clay-dark"></p>
+
+                <p class="mt-1 text-xs text-ink-mute leading-relaxed">
+                    <strong class="text-ink-soft font-medium">Klik otomatis:</strong> klik dinding, lalu geser Jangkauan bila area kurang atau berlebih.
+                    <strong class="text-ink-soft font-medium">Kuas:</strong> seret untuk merapikan; dengan Ikuti tepi, kuas tidak keluar dari permukaan yang sama.
+                </p>
+            </div>
+        </div>
+
+        
+        <aside class="lg:sticky lg:top-24">
+            <p class="text-sm font-medium">Pilih warna</p>
+
+            <div id="selected-color-info" class="hidden mt-3 flex items-center gap-3 border-y border-ink/10 py-3">
+                <div id="selected-color-swatch" class="w-10 h-10 rounded-sm ring-1 ring-ink/10 flex-shrink-0"></div>
+                <div class="min-w-0">
+                    <p class="font-display text-lg leading-tight truncate" id="selected-color-name"></p>
+                    <p class="chip-meta" id="selected-color-code"></p>
+                </div>
+            </div>
+
+            <div class="mt-4 grid grid-cols-6 lg:grid-cols-6 gap-1.5 max-h-[60vh] overflow-y-auto pr-1" id="color-palette" data-preselected="">
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #B8B8B8;"
+                            data-hex="#B8B8B8"
+                            data-code="PNS-ABU-002"
+                            data-name="Abu Asap"
+                            title="Abu Asap · PNS-ABU-002"
+                            aria-label="Abu Asap PNS-ABU-002">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #9E9E9E;"
+                            data-hex="#9E9E9E"
+                            data-code="PNS-ABU-001"
+                            data-name="Abu Batu"
+                            title="Abu Batu · PNS-ABU-001"
+                            aria-label="Abu Batu PNS-ABU-001">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #71797E;"
+                            data-hex="#71797E"
+                            data-code="PNS-ABU-004"
+                            data-name="Abu Besi"
+                            title="Abu Besi · PNS-ABU-004"
+                            aria-label="Abu Besi PNS-ABU-004">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #4B4B4B;"
+                            data-hex="#4B4B4B"
+                            data-code="PNS-ABU-005"
+                            data-name="Abu Grafis"
+                            title="Abu Grafis · PNS-ABU-005"
+                            aria-label="Abu Grafis PNS-ABU-005">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #C9C0BB;"
+                            data-hex="#C9C0BB"
+                            data-code="PNS-ABU-003"
+                            data-name="Abu Pasir"
+                            title="Abu Pasir · PNS-ABU-003"
+                            aria-label="Abu Pasir PNS-ABU-003">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #C2B5A5;"
+                            data-hex="#C2B5A5"
+                            data-code="PNS-ABU-006"
+                            data-name="Greige Hangat"
+                            title="Greige Hangat · PNS-ABU-006"
+                            aria-label="Greige Hangat PNS-ABU-006">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #F5F0E8;"
+                            data-hex="#F5F0E8"
+                            data-code="PNS-ABU-007"
+                            data-name="Warm White"
+                            title="Warm White · PNS-ABU-007"
+                            aria-label="Warm White PNS-ABU-007">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #A7D8DE;"
+                            data-hex="#A7D8DE"
+                            data-code="PNS-BLU-005"
+                            data-name="Air Jernih"
+                            title="Air Jernih · PNS-BLU-005"
+                            aria-label="Air Jernih PNS-BLU-005">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #D6EAF8;"
+                            data-hex="#D6EAF8"
+                            data-code="PNS-BLU-007"
+                            data-name="Biru Bayi"
+                            title="Biru Bayi · PNS-BLU-007"
+                            aria-label="Biru Bayi PNS-BLU-007">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #C5CBE3;"
+                            data-hex="#C5CBE3"
+                            data-code="PNS-BLU-006"
+                            data-name="Biru Lavender"
+                            title="Biru Lavender · PNS-BLU-006"
+                            aria-label="Biru Lavender PNS-BLU-006">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #CCCCFF;"
+                            data-hex="#CCCCFF"
+                            data-code="PNS-BLU-008"
+                            data-name="Biru Periwinkle"
+                            title="Biru Periwinkle · PNS-BLU-008"
+                            aria-label="Biru Periwinkle PNS-BLU-008">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #CDEEF5;"
+                            data-hex="#CDEEF5"
+                            data-code="PNS-BLU-002"
+                            data-name="Embun Biru"
+                            title="Embun Biru · PNS-BLU-002"
+                            aria-label="Embun Biru PNS-BLU-002">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #B8D8E8;"
+                            data-hex="#B8D8E8"
+                            data-code="PNS-BLU-004"
+                            data-name="Kabut Senja"
+                            title="Kabut Senja · PNS-BLU-004"
+                            aria-label="Kabut Senja PNS-BLU-004">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #AEE1F9;"
+                            data-hex="#AEE1F9"
+                            data-code="PNS-BLU-001"
+                            data-name="Langit Pagi"
+                            title="Langit Pagi · PNS-BLU-001"
+                            aria-label="Langit Pagi PNS-BLU-001">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #8FC1E3;"
+                            data-hex="#8FC1E3"
+                            data-code="PNS-BLU-003"
+                            data-name="Laut Dangkal"
+                            title="Laut Dangkal · PNS-BLU-003"
+                            aria-label="Laut Dangkal PNS-BLU-003">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #4682B4;"
+                            data-hex="#4682B4"
+                            data-code="PNS-BLD-004"
+                            data-name="Biru Baja"
+                            title="Biru Baja · PNS-BLD-004"
+                            aria-label="Biru Baja PNS-BLD-004">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #0047AB;"
+                            data-hex="#0047AB"
+                            data-code="PNS-BLD-003"
+                            data-name="Biru Cobalt"
+                            title="Biru Cobalt · PNS-BLD-003"
+                            aria-label="Biru Cobalt PNS-BLD-003">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #1B2A4A;"
+                            data-hex="#1B2A4A"
+                            data-code="PNS-BLD-002"
+                            data-name="Biru Navy"
+                            title="Biru Navy · PNS-BLD-002"
+                            aria-label="Biru Navy PNS-BLD-002">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #003153;"
+                            data-hex="#003153"
+                            data-code="PNS-BLD-005"
+                            data-name="Biru Prusia"
+                            title="Biru Prusia · PNS-BLD-005"
+                            aria-label="Biru Prusia PNS-BLD-005">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #1A3A5C;"
+                            data-hex="#1A3A5C"
+                            data-code="PNS-BLD-001"
+                            data-name="Laut Dalam"
+                            title="Laut Dalam · PNS-BLD-001"
+                            aria-label="Laut Dalam PNS-BLD-001">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #D4C5A9;"
+                            data-hex="#D4C5A9"
+                            data-code="PNS-CKL-005"
+                            data-name="Batu Kapur"
+                            title="Batu Kapur · PNS-CKL-005"
+                            aria-label="Batu Kapur PNS-CKL-005">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #9F7942;"
+                            data-hex="#9F7942"
+                            data-code="PNS-CKL-004"
+                            data-name="Cokelat Suede"
+                            title="Cokelat Suede · PNS-CKL-004"
+                            aria-label="Cokelat Suede PNS-CKL-004">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #7B3F00;"
+                            data-hex="#7B3F00"
+                            data-code="PNS-CKL-002"
+                            data-name="Kayu Jati"
+                            title="Kayu Jati · PNS-CKL-002"
+                            aria-label="Kayu Jati PNS-CKL-002">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #C4A882;"
+                            data-hex="#C4A882"
+                            data-code="PNS-CKL-003"
+                            data-name="Kopi Susu"
+                            title="Kopi Susu · PNS-CKL-003"
+                            aria-label="Kopi Susu PNS-CKL-003">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #BC8A5F;"
+                            data-hex="#BC8A5F"
+                            data-code="PNS-CKL-001"
+                            data-name="Tanah Liat"
+                            title="Tanah Liat · PNS-CKL-001"
+                            aria-label="Tanah Liat PNS-CKL-001">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #8C5E3C;"
+                            data-hex="#8C5E3C"
+                            data-code="PNS-CKL-006"
+                            data-name="Tembaga Tua"
+                            title="Tembaga Tua · PNS-CKL-006"
+                            aria-label="Tembaga Tua PNS-CKL-006">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #6B8E23;"
+                            data-hex="#6B8E23"
+                            data-code="PNS-GRN-008"
+                            data-name="Bambu Hijau"
+                            title="Bambu Hijau · PNS-GRN-008"
+                            aria-label="Bambu Hijau PNS-GRN-008">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #95D5B2;"
+                            data-hex="#95D5B2"
+                            data-code="PNS-GRN-002"
+                            data-name="Daun Muda"
+                            title="Daun Muda · PNS-GRN-002"
+                            aria-label="Daun Muda PNS-GRN-002">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #44896A;"
+                            data-hex="#44896A"
+                            data-code="PNS-GRN-010"
+                            data-name="Eucalyptus"
+                            title="Eucalyptus · PNS-GRN-010"
+                            aria-label="Eucalyptus PNS-GRN-010">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #2D6A4F;"
+                            data-hex="#2D6A4F"
+                            data-code="PNS-GRN-001"
+                            data-name="Hutan Pinus"
+                            title="Hutan Pinus · PNS-GRN-001"
+                            aria-label="Hutan Pinus PNS-GRN-001">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #00A86B;"
+                            data-hex="#00A86B"
+                            data-code="PNS-GRN-009"
+                            data-name="Jade Tropis"
+                            title="Jade Tropis · PNS-GRN-009"
+                            aria-label="Jade Tropis PNS-GRN-009">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #52796F;"
+                            data-hex="#52796F"
+                            data-code="PNS-GRN-003"
+                            data-name="Lumut Basah"
+                            title="Lumut Basah · PNS-GRN-003"
+                            aria-label="Lumut Basah PNS-GRN-003">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #98E8C1;"
+                            data-hex="#98E8C1"
+                            data-code="PNS-GRN-006"
+                            data-name="Mint Segar"
+                            title="Mint Segar · PNS-GRN-006"
+                            aria-label="Mint Segar PNS-GRN-006">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #1B4332;"
+                            data-hex="#1B4332"
+                            data-code="PNS-GRN-005"
+                            data-name="Rimba Malam"
+                            title="Rimba Malam · PNS-GRN-005"
+                            aria-label="Rimba Malam PNS-GRN-005">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #9CAF88;"
+                            data-hex="#9CAF88"
+                            data-code="PNS-GRN-007"
+                            data-name="Sage Klasik"
+                            title="Sage Klasik · PNS-GRN-007"
+                            aria-label="Sage Klasik PNS-GRN-007">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #74C69D;"
+                            data-hex="#74C69D"
+                            data-code="PNS-GRN-004"
+                            data-name="Sawah Hijau"
+                            title="Sawah Hijau · PNS-GRN-004"
+                            aria-label="Sawah Hijau PNS-GRN-004">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #36454F;"
+                            data-hex="#36454F"
+                            data-code="PNS-HTM-001"
+                            data-name="Arang Malam"
+                            title="Arang Malam · PNS-HTM-001"
+                            aria-label="Arang Malam PNS-HTM-001">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #191970;"
+                            data-hex="#191970"
+                            data-code="PNS-HTM-003"
+                            data-name="Biru Tengah Malam"
+                            title="Biru Tengah Malam · PNS-HTM-003"
+                            aria-label="Biru Tengah Malam PNS-HTM-003">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #1A2E22;"
+                            data-hex="#1A2E22"
+                            data-code="PNS-HTM-004"
+                            data-name="Hijau Hutan Malam"
+                            title="Hijau Hutan Malam · PNS-HTM-004"
+                            aria-label="Hijau Hutan Malam PNS-HTM-004">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #1C1C1E;"
+                            data-hex="#1C1C1E"
+                            data-code="PNS-HTM-002"
+                            data-name="Hitam Matte"
+                            title="Hitam Matte · PNS-HTM-002"
+                            aria-label="Hitam Matte PNS-HTM-002">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #FFBF00;"
+                            data-hex="#FFBF00"
+                            data-code="PNS-KNG-006"
+                            data-name="Amber Hangat"
+                            title="Amber Hangat · PNS-KNG-006"
+                            aria-label="Amber Hangat PNS-KNG-006">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #FFD700;"
+                            data-hex="#FFD700"
+                            data-code="PNS-KNG-002"
+                            data-name="Kuning Matahari"
+                            title="Kuning Matahari · PNS-KNG-002"
+                            aria-label="Kuning Matahari PNS-KNG-002">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #FDEEA7;"
+                            data-hex="#FDEEA7"
+                            data-code="PNS-KNG-001"
+                            data-name="Kuning Mentega"
+                            title="Kuning Mentega · PNS-KNG-001"
+                            aria-label="Kuning Mentega PNS-KNG-001">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #FFF3B0;"
+                            data-hex="#FFF3B0"
+                            data-code="PNS-KNG-003"
+                            data-name="Kuning Pastel"
+                            title="Kuning Pastel · PNS-KNG-003"
+                            aria-label="Kuning Pastel PNS-KNG-003">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #FFCBA4;"
+                            data-hex="#FFCBA4"
+                            data-code="PNS-KNG-005"
+                            data-name="Oranye Persik"
+                            title="Oranye Persik · PNS-KNG-005"
+                            aria-label="Oranye Persik PNS-KNG-005">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #C86B3C;"
+                            data-hex="#C86B3C"
+                            data-code="PNS-KNG-004"
+                            data-name="Oranye Terakota"
+                            title="Oranye Terakota · PNS-KNG-004"
+                            aria-label="Oranye Terakota PNS-KNG-004">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #8B0045;"
+                            data-hex="#8B0045"
+                            data-code="PNS-MRM-007"
+                            data-name="Berry Gelap"
+                            title="Berry Gelap · PNS-MRM-007"
+                            aria-label="Berry Gelap PNS-MRM-007">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #FFB6C1;"
+                            data-hex="#FFB6C1"
+                            data-code="PNS-MRM-002"
+                            data-name="Blush Pink"
+                            title="Blush Pink · PNS-MRM-002"
+                            aria-label="Blush Pink PNS-MRM-002">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #DCAE96;"
+                            data-hex="#DCAE96"
+                            data-code="PNS-MRM-001"
+                            data-name="Dusty Rose"
+                            title="Dusty Rose · PNS-MRM-001"
+                            aria-label="Dusty Rose PNS-MRM-001">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #D8BFD8;"
+                            data-hex="#D8BFD8"
+                            data-code="PNS-MRM-004"
+                            data-name="Lavender Mist"
+                            title="Lavender Mist · PNS-MRM-004"
+                            aria-label="Lavender Mist PNS-MRM-004">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #C0829A;"
+                            data-hex="#C0829A"
+                            data-code="PNS-MRM-003"
+                            data-name="Mauve Senja"
+                            title="Mauve Senja · PNS-MRM-003"
+                            aria-label="Mauve Senja PNS-MRM-003">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #673A52;"
+                            data-hex="#673A52"
+                            data-code="PNS-MRM-005"
+                            data-name="Plum Tua"
+                            title="Plum Tua · PNS-MRM-005"
+                            aria-label="Plum Tua PNS-MRM-005">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #E07B54;"
+                            data-hex="#E07B54"
+                            data-code="PNS-MRM-006"
+                            data-name="Terracotta Pink"
+                            title="Terracotta Pink · PNS-MRM-006"
+                            aria-label="Terracotta Pink PNS-MRM-006">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #F2EDD7;"
+                            data-hex="#F2EDD7"
+                            data-code="PNS-PTH-007"
+                            data-name="Krem Pasir"
+                            title="Krem Pasir · PNS-PTH-007"
+                            aria-label="Krem Pasir PNS-PTH-007">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #FFF5DC;"
+                            data-hex="#FFF5DC"
+                            data-code="PNS-PTH-006"
+                            data-name="Krem Susu"
+                            title="Krem Susu · PNS-PTH-006"
+                            aria-label="Krem Susu PNS-PTH-006">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #F8F8FF;"
+                            data-hex="#F8F8FF"
+                            data-code="PNS-PTH-004"
+                            data-name="Putih Awan"
+                            title="Putih Awan · PNS-PTH-004"
+                            aria-label="Putih Awan PNS-PTH-004">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #FFF8E7;"
+                            data-hex="#FFF8E7"
+                            data-code="PNS-PTH-002"
+                            data-name="Putih Gading"
+                            title="Putih Gading · PNS-PTH-002"
+                            aria-label="Putih Gading PNS-PTH-002">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #FAF9F6;"
+                            data-hex="#FAF9F6"
+                            data-code="PNS-PTH-005"
+                            data-name="Putih Kapas"
+                            title="Putih Kapas · PNS-PTH-005"
+                            aria-label="Putih Kapas PNS-PTH-005">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #F5F5F0;"
+                            data-hex="#F5F5F0"
+                            data-code="PNS-PTH-003"
+                            data-name="Putih Mutiara"
+                            title="Putih Mutiara · PNS-PTH-003"
+                            aria-label="Putih Mutiara PNS-PTH-003">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #FFFFFF;"
+                            data-hex="#FFFFFF"
+                            data-code="PNS-PTH-001"
+                            data-name="Putih Salju"
+                            title="Putih Salju · PNS-PTH-001"
+                            aria-label="Putih Salju PNS-PTH-001">
+                    </button>
+                                    <button type="button"
+                            class="palette-swatch aspect-square rounded-sm ring-2 ring-transparent ring-offset-1 ring-offset-paper hover:ring-ink/40 aria-pressed:ring-ink transition"
+                            aria-pressed="false"
+                            style="background-color: #F9F6EE;"
+                            data-hex="#F9F6EE"
+                            data-code="PNS-PTH-008"
+                            data-name="Putih Tulang"
+                            title="Putih Tulang · PNS-PTH-008"
+                            aria-label="Putih Tulang PNS-PTH-008">
+                    </button>
+                            </div>
+
+            <p class="mt-4 text-xs text-ink-mute leading-relaxed">
+                Pilih warna, lalu klik dinding pada foto.
+            </p>
+        </aside>
+
+    </div>
+</section>
+
+<link rel="modulepreload" as="script" href="/pains-web/build/assets/visualizer-BeFa7QGp.js" /><link rel="modulepreload" as="script" href="/pains-web/build/assets/color-lab-CJdIUzys.js" /><script type="module" src="/pains-web/build/assets/visualizer-BeFa7QGp.js"></script>    </main>
+
+    
+    <footer class="mt-28 bg-ink text-paper">
+        
+        <div class="flex h-2" aria-hidden="true">
+                            <span class="flex-1" style="background: #F2EDD7"></span>
+                            <span class="flex-1" style="background: #9CAF88"></span>
+                            <span class="flex-1" style="background: #B8D8E8"></span>
+                            <span class="flex-1" style="background: #C4A882"></span>
+                            <span class="flex-1" style="background: #DCAE96"></span>
+                            <span class="flex-1" style="background: #FDEEA7"></span>
+                            <span class="flex-1" style="background: #52796F"></span>
+                            <span class="flex-1" style="background: #1B2A4A"></span>
+                            <span class="flex-1" style="background: #C86B3C"></span>
+                    </div>
+
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-16 pb-10">
+            <div class="grid gap-12 md:grid-cols-[1.6fr_1fr_1fr]">
+                <div>
+                    <span class="inline-flex items-center gap-2 ">
+    <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true" class="flex-shrink-0">
+        <rect x="7" y="4" width="6" height="24" rx="1" fill="currentColor"/>
+        <path d="M14.5 4H17a8 8 0 0 1 0 16h-2.5z" fill="#9CAF88"/>
+    </svg>
+            <span class="font-display text-[1.6rem] leading-none tracking-tight">Pains</span>
+    </span>
+                    <p class="mt-5 max-w-sm text-paper/70 leading-relaxed">
+                        Katalog warna cat untuk ruangan Anda. Tersedia di toko bangunan di Banjarmasin.
+                    </p>
+                    <a href="/pains-web/katalog" class="btn-light mt-7">Buka katalog</a>
+                </div>
+                <div>
+                    <p class="text-sm text-paper/50">Jelajahi</p>
+                    <ul class="mt-4 space-y-2.5">
+                        <li><a href="/pains-web/katalog" class="hover:text-white text-paper/85">Katalog warna</a></li>
+                        <li><a href="/pains-web/visualisasi" class="hover:text-white text-paper/85">Visualisasi ruangan</a></li>
+                        <li><a href="/pains-web/favorit" class="hover:text-white text-paper/85">Favorit saya</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="text-sm text-paper/50">Kontak</p>
+                    <ul class="mt-4 space-y-2.5">
+                        <li><a href="mailto:hello@pains.id" class="hover:text-white text-paper/85">hello@pains.id</a></li>
+                                            </ul>
+                </div>
+            </div>
+
+            <p class="mt-16 font-display font-light text-[22vw] sm:text-[14rem] leading-[0.8] tracking-[-0.04em] text-paper/[.06] select-none" aria-hidden="true">Pains</p>
+
+            <div class="mt-6 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between gap-2 text-xs text-paper/45">
+                <p>&copy; 2026 Pains · Banjarmasin</p>
+                <p>Foto interior dari Unsplash:
+                                            <a href="https://unsplash.com/@spacejoy" class="underline underline-offset-2 hover:text-paper" target="_blank" rel="noopener">Spacejoy</a>,
+                                            <a href="https://unsplash.com/@leeanneva" class="underline underline-offset-2 hover:text-paper" target="_blank" rel="noopener">LeeAnn Cline</a>,
+                                            <a href="https://unsplash.com/@minhphamdesign" class="underline underline-offset-2 hover:text-paper" target="_blank" rel="noopener">Minh Pham</a>
+                                    </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
